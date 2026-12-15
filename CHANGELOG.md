@@ -1,12 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/money` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-15
+
+### Added
+
+- `Currency::ofNumericCode()`: the currency of a three-digit ISO 4217 numeric code, as a payment terminal or a bank
+  file writes it (`124` for `CAD`); a code reassigned to the successor of a former currency names the one in use today.
+- `InvalidCurrencyCode`, thrown for a numeric code that is not three digits, apart from `UnknownCurrency`, thrown for
+  three digits no currency has.
+
 ## 0.1.1-alpha - 2026-11-17
 
-The next version is 0.1.1-alpha: documentation only.
+Documentation only.
 
 ### Changed
 
